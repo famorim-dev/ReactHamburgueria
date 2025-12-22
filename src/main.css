@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Unbounded:wght@200..900&family=Varela+Round&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -10,4 +12,16 @@
   --color-muted: #A1A1AA;
   --color-success: #22C55E;
   --color-error: #EF4444;
+
+  --color-button-primary: var(--color-primary);
+  --color-button-primary-hover: #be123c;
+  --color-button-primary-text: #ffffff;
+  --color-button-secondary: var(--color-secondary);
+  --color-button-secondary-text: #000000;
+  --color-button-success: var(--color-success);
+  --color-button-success-text: #ffffff;
+  --color-button-danger: var(--color-error);
+
+  --font-title: 'BBH Bogle', sans-serif;
+  --font-text: 'Varela Round', sans-serif;
 }
