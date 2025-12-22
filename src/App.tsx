@@ -3,13 +3,16 @@ import Rotas from "./routes/router.js"
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query"
 import { ToastContainer } from "react-toastify";
 
+const query = new QueryClient();
+
 function App() {
-  const query = new QueryClient();
   return (
     <QueryClientProvider client={query}>
       <BrowserRouter>
-        <Rotas/>
+        <div className="bg-background text-text min-h-screen">
+          <Rotas/>
         <ToastContainer/>
+        </div>
       </BrowserRouter>
     </QueryClientProvider>
   )
