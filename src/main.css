@@ -3,15 +3,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0F0F0F;
+  --color-background: #C5D0D9;
   --color-border: #262626;
   --color-card: #1a1a1a;
   --color-primary: #e11d48;
   --color-secondary: #FACC15;
-  --color-text: #fafafa;
+  --color-text: #0D0D0D;
   --color-muted: #A1A1AA;
   --color-success: #22C55E;
   --color-error: #EF4444;
+  --color-input: #EBEFF2;
 
   --color-button-primary: var(--color-primary);
   --color-button-primary-hover: #be123c;
